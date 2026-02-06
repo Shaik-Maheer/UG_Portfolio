@@ -1,0 +1,38 @@
+{
+    "background": {
+      "color": "transparent"
+    },
+    "particles": {
+      "number": {
+        "value": 60
+      },
+      "color": {
+        "value": "#00aaff"
+      },
+      "shape": {
+        "type": "circle"
+      },
+      "opacity": {
+        "value": 0.6
+      },
+      "size": {
+        "value": { "min": 5, "max": 12 }
+      },
+      "move": {
+        "enable": true,
+        "speed": 1.5,
+        "direction": "top",
+        "straight": false
+      }
+    },
+    "interactivity": {
+      "events": {
+        "onHover": { "enable": true, "mode": "bubble" }
+      },
+      "modes": {
+       "bubble": { "distance": 250, "size": 20, "duration": 2 }
+      }
+    },
+    "detectRetina": true
+  }
+  
